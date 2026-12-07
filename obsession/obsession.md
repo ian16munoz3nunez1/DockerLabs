@@ -5,9 +5,9 @@
 # 📌 General information
 
 
-| Machine   | Difficulty | Author | Target IP  | Category                                                   |
+| Machine   | Difficulty | Author | Target IP  | Category                                                  |
 | --------- | ---------- | ------ | ---------- | --------------------------------------------------------- |
-| Obsession | Very easy  | Juan   | 172.17.0.2 - Web enumeration<br>- Network protocols (ftp, ssh, http) -  |
+| Obsession | Very easy  | Juan   | 172.17.0.2 | - Web enumeration<br>- Network protocols (ftp, ssh, http) |
 
 ![[obsession.png]]
 

@@ -15,6 +15,15 @@
 Identify exposed services, detect vulnerabilities, gain access to the target system and obtain the flags.
 
 
+# 🛠️ Tools
+
+- ***ping***: Connectivity and range check
+- ***nmap***: Port and services scanning, recognition and alternative ssh brute force attack
+- ***hydra***: ssh brute force attacks
+- ***curl***: Web requests
+- ***find***: Search for files and its permissions
+
+
 # 🔌 Ports
 
 | Port | Service |
@@ -51,6 +60,10 @@ nmap -Pn -sS -sV -sC -O 172.17.0.2
 
 # 🌐 Requesting web page content
 
+```bash
+curl -I http://172.17.0.2
+```
+
 Headers
 
 ```
@@ -64,6 +77,10 @@ Accept-Ranges: bytes
 Content-Length: 4457  
 Vary: Accept-Encoding  
 Content-Type: text/html
+```
+
+```bash
+curl -i http://172.17.0.2
 ```
 
 Content

@@ -1,5 +1,5 @@
 
-# 🐳 DockerLabs - BreakMySSH
+# 🐳 DockerLabs - Vacaciones
 
 
 # 📌 General information
@@ -8,7 +8,7 @@
 | ---------- | ---------- | ------- | ---------- | ---------------------- |
 | Vacaciones | Very easy  | Romabri | 172.17.0.2 | Service: ssh (22 port) |
 
-![](vacaciones/vacaciones.png)
+![](vacaciones.png)
 
 
 # 🎯 Objective
@@ -38,7 +38,7 @@ First, search for reachable hosts with
 nmap -sn 172.17.0.0/24
 ```
 
-![](vacaciones/img_1.png)
+![](img_1.png)
 
 
 # 📡 Connectivity with ***ping***
@@ -48,7 +48,7 @@ ping -c4 172.17.0.2
 ```
 
 Result:
-![](vacaciones/img_2.png)
+![](img_2.png)
 
 
 # 🩻 Port scan with ***nmap***
@@ -59,7 +59,7 @@ Scan target host ports using `nmap` with
 nmap -p- -Pn -sS -sV -sC -O 172.17.0.2
 ```
 
-![](vacaciones/img_3.png)
+![](img_3.png)
 
 
 # 🌐 Web requests
@@ -72,7 +72,7 @@ curl -i http://172.17.0.2
 
 The result is
 
-![](vacaciones/img_4.png)
+![](img_4.png)
 
 There's just a message that give us a hint about the system users. With this information, we can try a brute force attack
 
@@ -87,29 +87,29 @@ hydra -l camilo -P /usr/share/wordlists/rockyou.txt -t 4 -v ssh://172.17.0.2
 
 The result is:
 
-![](vacaciones/img_5.png)
+![](img_5.png)
 
 
 # 🔗 The ssh connection
 
 Once we obtain the valid credentials, we can connect through ssh to host target
 
-![](vacaciones/img_6.png)
+![](img_6.png)
 
 Now that we're connected with found credentials, we can check the mail mentioned in web page from Juan user in path `/var/mail/camilo`
 
-![](vacaciones/img_7.png)
+![](img_7.png)
 
 Now we have the password for user Juan, that may have root permissions
 
-![](vacaciones/img_8.png)
+![](img_8.png)
 
 
 # 📈 Privilege escalation
 
 Checking the root access with `sudo -l` we obtain the following result:
 
-![](vacaciones/img_9.png)
+![](img_9.png)
 
 With this information, we can run an interactive shell running
 

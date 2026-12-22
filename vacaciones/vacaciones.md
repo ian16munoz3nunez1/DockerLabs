@@ -147,6 +147,6 @@ Target machine exploited successfully
 
 1. Indentify open ports.
 2. Web requests to server
-3. Using `hydra` or `medusa` for a brute-force attacj through ssh.
+3. Using `hydra` or `medusa` for a brute-force attack through ssh.
 4. Valid credentials detection.
 5. Connecting via ssh with found credentials.

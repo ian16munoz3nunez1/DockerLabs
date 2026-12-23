@@ -5,7 +5,7 @@
 
 | Machine | Difficulty | Author  | Target IP  | Category               |
 | ------- | ---------- | ------- | ---------- | ---------------------- |
-| Flynn   | Very easy  | 4nonymo | 172.17.0.2 | Service: ssh (22 port) |
+| Flynn   | Easy       | 4nonymo | 172.17.0.2 | Service: ssh (22 port) |
 
 ![](flynn_docker.png)
 
